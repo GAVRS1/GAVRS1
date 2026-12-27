@@ -1,22 +1,25 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GAVRS1/GAVRS1/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GAVRS1/GAVRS1/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/GAVRS1/GAVRS1/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</picture>
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi%2C+I%27m+Timur+%F0%9F%91%8B;Full+Stack+Developer;React+%E2%80%A2+ASP.NET+%E2%80%A2+PostgreSQL;Telegram+Mini+Apps+%E2%80%A2+WEB3" alt="Typing SVG" />
 
-I build web applications, Telegram Mini Apps and backend services.
-Applied Informatics student, sharpening my skills on pet projects and freelance work.
+Я Тимур Бегинов, веб-разработчик из Москвы. Делаю интерфейсы на React и TypeScript, Telegram Mini Apps и инструменты автоматизации на Python.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-gavrs.ru-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gavrs.ru)
-[![Telegram](https://img.shields.io/badge/Telegram-@rsgavrs-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rsgavrs)
+Открыт к удалённой работе в команде и оплачиваемым проектам.
+
+**[Попробовать ЛАПУ](https://gavrs1.github.io/Animal-translator/) · [Все проекты](https://gavrs.ru/) · [Написать в Telegram](https://t.me/rsgavrs)**
 
 </div>
 
----
+## Избранные проекты
+
+| Проект | Что я сделал | Технологии |
+|---|---|---|
+| [ЛАПА](https://github.com/GAVRS1/Animal-translator) | Показываю, как поведение питомца и обстановка влияют на каждую версию ответа. Тесты логики проверяют 7 680 комбинаций ввода. | React, TypeScript, Tailwind CSS, Playwright |
+| [Крестики-нолики в Telegram](https://github.com/GAVRS1/Telegram-game-Tic-tac-toe) | Реализовал подбор соперника и приглашения друзей. Сервер проверяет ходы и синхронизирует поле у обоих игроков. | React, Node.js, WebSocket, PostgreSQL |
+| [Blog Platform](https://github.com/GAVRS1/Blog-Platform) | Собрал редактор публикаций с фото, аудио и видео, личные сообщения и уведомления в реальном времени. | React, ASP.NET Core, EF Core, PostgreSQL, SignalR |
+| [Browser Agent](https://github.com/GAVRS1/Browser_GPT_agent) | Агент открывает страницы и заполняет формы по текстовому запросу. Подключил локальные и облачные модели. | Python, Playwright, FastAPI, Ollama |
+
+**Ещё проекты** · [Видеоредактор](https://github.com/GAVRS1/VideoEditor) · [Профили Chrome](https://github.com/GAVRS1/Chrome-profiles-manager) · [Web3](https://github.com/GAVRS1/Auto_Transaction)
 
 ## 🛠 Tech Stack
 
@@ -24,6 +27,7 @@ Applied Informatics student, sharpening my skills on pet projects and freelance 
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
@@ -43,20 +47,15 @@ Applied Informatics student, sharpening my skills on pet projects and freelance 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Telegram Bots](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 
-## 🚀 Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [Blog-Platform](https://github.com/GAVRS1/Blog-Platform) | Content publishing platform with moderation and user profiles | C#, WPF, EF Core, PostgreSQL |
-| [Telegram-game-Tic-tac-toe](https://github.com/GAVRS1/Telegram-game-Tic-tac-toe) | Online game inside Telegram: matches with friends, leaderboard, achievements | JavaScript, React, WebSocket |
-| [Browser_GPT_agent](https://github.com/GAVRS1/Browser_GPT_agent) | AI agent that performs actions in a real browser from a text task | Python, LLM, Playwright |
-| [VideoEditor](https://github.com/GAVRS1/VideoEditor) | Telegram bot: video editing for social media with automatic subtitles | Python, ASR |
-| [Auto_Transaction](https://github.com/GAVRS1/Auto_Transaction) | WEB3 toolkit: token swaps, NFT minting, proxy support | Python, web3 |
-| [Chrome-profiles-manager](https://github.com/GAVRS1/Chrome-profiles-manager) | Chrome profile manager with input mirroring across windows | Python, Chrome Extension |
-
 <div align="center">
 
 ## 📊 Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GAVRS1/GAVRS1/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GAVRS1/GAVRS1/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/GAVRS1/GAVRS1/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</picture>
 
 <img src="https://streak-stats.demolab.com?user=GAVRS1&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
